@@ -1,0 +1,28 @@
+name: tinyfish
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: search
+  tags:
+    - tinyfish
+    - search
+    - web-scraping
+    - browser-automation
+    - remote
+about:
+  title: TinyFish
+  description: TinyFish gives AI agents live web search, page fetching and content extraction, browser automation, remote browser sessions, and page monitoring.
+  icon: https://www.google.com/s2/favicons?domain=tinyfish.ai&sz=128
+remote:
+  transport_type: streamable-http
+  url: https://agent.tinyfish.ai/mcp
+  headers:
+    X-API-Key: "${TINYFISH_API_KEY}"
+config:
+  description: Configure your TinyFish API key
+  secrets:
+    - name: tinyfish.api_key
+      env: TINYFISH_API_KEY
+      example: <YOUR_TINYFISH_API_KEY>
+      description: Create a key at https://agent.tinyfish.ai/api-keys
